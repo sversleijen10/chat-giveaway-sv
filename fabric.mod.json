@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "svxzzgames",
+  "version": "1.0.0",
+  "name": "Svxzz Games",
+  "environment": "client",
+  "entrypoints": { "client": ["svxzz.Hub"] },
+  "depends": { "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" },
+  "breaks": { "chatgiveaway": "*", "chatrace": "*" }
+}
